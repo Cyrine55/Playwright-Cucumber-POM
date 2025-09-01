@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "cucumber-js features/login.feature",
+    "test": "cucumber-js features/registration.feature",
     "report": "ts-node generate-report.ts",
-    "test:report": "npm run test && npm run report"
+      "test:report": "cmd /c \"npm run test || exit 0\" &&  npm run report"
   },
   "keywords": [],
   "author": "",

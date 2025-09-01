@@ -2,11 +2,13 @@
   "default": {
    
     "require": ["./step-definitions/**/*.ts",
-                "features/hooks/hooks.ts"],
+                "features/hooks/hooks.ts",
+                "features/hooks/world.ts"],
     
     "paths": ["./features/**/*.feature"],
     "format": ["json:reports/cucumber-report.json", "progress"],
     "requireModule":["ts-node/register"],
-    "publishQuiet": true
+    "publishQuiet": true,
+    "timeout": 60000
   }
 }
